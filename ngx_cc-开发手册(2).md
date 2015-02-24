@@ -1,13 +1,13 @@
-* 接口：ngx_cc的API - route
-  * route.cc与route.cast
-    * 通道内通信与跨通道通信
-    * 子通道
-    * 目标通道需要识别子通道
-    * 跨通道通信的终极方案：切换到目标通道
-  * route.self与route.remote
-    * 子通道本质上一种remote call
-  * route.isRoot()
-  * route.isInvokeAtMaster()
+* [接口：ngx_cc的API - route](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#%E6%8E%A5%E5%8F%A3ngx_cc%E7%9A%84api---route)
+  * [route.cc与route.cast](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#routecc%E4%B8%8Eroutecast)
+    * [通道内通信与跨通道通信](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#1-%E9%80%9A%E9%81%93%E5%86%85%E9%80%9A%E4%BF%A1%E4%B8%8E%E8%B7%A8%E9%80%9A%E9%81%93%E9%80%9A%E4%BF%A1)
+    * [子通道](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#2-%E5%AD%90%E9%80%9A%E9%81%93)
+    * [目标通道需要识别子通道](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#3-%E7%9B%AE%E6%A0%87%E9%80%9A%E9%81%93%E9%9C%80%E8%A6%81%E8%AF%86%E5%88%AB%E5%AD%90%E9%80%9A%E9%81%93)
+    * [跨通道通信的终极方案：切换到目标通道](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#4-%E8%B7%A8%E9%80%9A%E9%81%93%E9%80%9A%E4%BF%A1%E7%9A%84%E7%BB%88%E6%9E%81%E6%96%B9%E6%A1%88%E5%88%87%E6%8D%A2%E5%88%B0%E7%9B%AE%E6%A0%87%E9%80%9A%E9%81%93)
+  * [route.self与route.remote](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#routeself%E4%B8%8Erouteremote)
+    * [子通道本质上一种remote call](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#1-%E5%AD%90%E9%80%9A%E9%81%93%E6%9C%AC%E8%B4%A8%E4%B8%8A%E4%B8%80%E7%A7%8Dremote-call)
+  * [route.isRoot()](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#routeisroot)
+  * [route.isInvokeAtMaster()](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2)#routeisinvokeatmaster)
 
 ## 接口：ngx_cc的API - route
 以如下代码为例：
