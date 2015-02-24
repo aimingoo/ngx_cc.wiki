@@ -343,7 +343,7 @@ route_4 = ngx_cc:new('channel_4')
 			proxy_connect_timeout   2s;
 		}
 ```
-> 注1：read/write_timeout的值非常小，这是因为ngx_cc主要用来处理私有网络（集群）内的通信，其通信质量会很高；
+> 注1：read/send_timeout的值非常小，这是因为ngx_cc主要用来处理私有网络（集群）内的通信，其通信质量会很高；
 
 > 注2：connect_timeout设为2s，主要是考虑到不应当因为ngx_cc的节点间通信而使当前（正在进行中的）request被挂起过久时间。
 
