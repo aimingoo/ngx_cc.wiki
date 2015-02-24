@@ -1,13 +1,13 @@
-  * 快速入门
-    * 基本的运行环境
-    * 一个本地测试的集群
-    * 添加你自己的代码
-  * 接口：nginx.conf中的location
-  * 接口：ngx_cc的API - ngx_cc
-    * ngx_cc:new
-    * ngx_cc.say
-    * ngx_cc.invokes
-    * ngx_cc.optionAgain与ngx_cc.optionAgain2
+  * [快速入门](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+    * [基本的运行环境](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#%E5%9F%BA%E6%9C%AC%E7%9A%84%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83)
+    * [一个本地测试的集群](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#%E4%B8%80%E4%B8%AA%E6%9C%AC%E5%9C%B0%E6%B5%8B%E8%AF%95%E7%9A%84%E9%9B%86%E7%BE%A4)
+    * [添加你自己的代码](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#%E6%B7%BB%E5%8A%A0%E4%BD%A0%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BB%A3%E7%A0%81)
+  * [接口：nginx.conf中的location](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#%E6%8E%A5%E5%8F%A3nginxconf%E4%B8%AD%E7%9A%84location)
+  * [接口：ngx_cc的API - ngx_cc](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#%E6%8E%A5%E5%8F%A3ngx_cc%E7%9A%84api---ngx_cc)
+    * [ngx_cc:new](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#ngx_ccnew)
+    * [ngx_cc.say](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#ngx_ccsay)
+    * [ngx_cc.invokes](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#ngx_ccinvokes)
+    * [ngx_cc.optionAgain与ngx_cc.optionAgain2](ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(1)#ngx_ccoptionagain%E4%B8%8Engx_ccoptionagain2)
 
 ## 快速入门
 
@@ -208,7 +208,7 @@ cast是由ngx_cc内部调用的。正常情况下，用户代码也不应当通�
 
 /channel_name/hub是留给节点之间或外部请求的，所以除非你从本机之外发起http请求，也不建议用户代码直接使用/channel_name/hub。
 
-所有使用ngx_cc的通讯，推荐使用后文“接口：ngx_cc的API - route”所述的接口。
+所有使用ngx_cc的通讯，推荐使用文档“[ngx_cc 开发手册(2)](https://github.com/aimingoo/ngx_cc/wiki/ngx_cc-%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C(2))”所述的route接口。
 
 ## 接口：ngx_cc的API - ngx_cc
 ngx_cc的API分成两组，以如下代码为例：
@@ -218,8 +218,8 @@ route = ngx_cc:new()
 ```
 第一组API是是ngx_cc上的属性（你可以理解为类方法/成员）：
 ```
-ngx_cc.tasks         : 缺省的任务列表，你需要自已提供tasks management module来驱动它，参见module/heartbeat.lua和本文档的“ngx_cc: 集群的健壮性”小节
-ngx_cc.channels      : 所有channel的索引表，参见本文档的“ngx_cc: 集群的健壮性”小节中的'scanTasksByWork'任务
+ngx_cc.tasks         : 缺省的任务列表，你需要自已提供tasks management module来驱动它，参见module/heartbeat.lua和文档“ngx_cc的架构”之“集群的健壮性”小节
+ngx_cc.channels      : 所有channel的索引表，使用示例见文档“ngx_cc的架构”之“集群的健壮性”小节中的'scanTasksByWork'任务
 ngx_cc.cluster       : 全局的/默认的集群配置信息
 ngx_cc:new()         : 集群架构设定、初始化以及channel通信route的创建
 ngx_cc.optionAgain() : ngx_cc通信的助手/工具函数
