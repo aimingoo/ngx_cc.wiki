@@ -1,5 +1,3 @@
-# ngx_cc的架构
-
   * [集群架构](ngx_cc%E7%9A%84%E6%9E%B6%E6%9E%84#ngx_cc-%E9%9B%86%E7%BE%A4%E6%9E%B6%E6%9E%84)
   * [集群通信架构](ngx_cc%E7%9A%84%E6%9E%B6%E6%9E%84#ngx_cc-%E9%9B%86%E7%BE%A4%E9%80%9A%E4%BF%A1%E6%9E%B6%E6%9E%84)
   * [异构的集群通信模型](ngx_cc%E7%9A%84%E6%9E%B6%E6%9E%84#ngx_cc-%E5%BC%82%E6%9E%84%E7%9A%84%E9%9B%86%E7%BE%A4%E9%80%9A%E4%BF%A1%E6%A8%A1%E5%9E%8B)
