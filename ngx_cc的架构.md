@@ -339,7 +339,7 @@ route_4 = ngx_cc:new('channel_4')
 			internal;
 			...
 			proxy_read_timeout      2s;
-			proxy_write_timeout     2s;
+			proxy_send_timeout      2s;
 			proxy_connect_timeout   2s;
 		}
 ```
