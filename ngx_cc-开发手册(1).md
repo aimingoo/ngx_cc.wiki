@@ -230,7 +230,7 @@ ngx_cc.invokes()     : 使指定channel响应当前http reuest所请求的服务
 #### ngx_cc:new
 > function ngx_cc:new(channel, options)
 
-该函数是整个ngx_cc框架中需要用':'调用的方法，它用于创建一个指定通道(channel)上的可通讯实例，一般称为route。例如：
+该函数是整个ngx_cc框架中唯一需要用':'调用的方法，它用于创建一个指定通道(channel)上的可通讯实例，一般称为route。例如：
 ```lua
 route = ngx_cc:new('test')
 ```
