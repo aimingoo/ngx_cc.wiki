@@ -1,11 +1,13 @@
 # NGX_CC v2 的新功能
 除了一些小的BUG修正之外，ngx_cc v2.0.0主要实现了如下四个方面的特性：
-1. 动态节点迁移
-2. 结点失效检查
-3. 更加友好的多通道支持
-4. 实现与N4C框架的集成
+- 动态节点迁移
+- 结点失效检查
+- 更加友好的多通道支持
+- 实现与N4C框架的集成
 
 这些特性主要用于构建一个高性能的通信集群，确保在不停机的前提下应对系统在线变化。
+
+其它的变更细节参见：[https://github.com/aimingoo/ngx_cc#history](https://github.com/aimingoo/ngx_cc#history)
 
 # 如何实现动态节点迁移
 缺省情况下，clients将自己的"ip:port"登记到super的列表中，然而一旦super node出了问题，例如说它要update，那么怎么办呢？
